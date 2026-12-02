@@ -2,7 +2,7 @@ import './App.css'
 import Home from './pages/Home'
 import Blogs from './pages/blog/Blogs'
 import AboutUs from './pages/AboutUs'
-import ContactUs from './pages/ContactUs'
+// import ContactUs from './pages/ContactUs'
 import PageNotFound from './pages/PageNotFound'
 
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
